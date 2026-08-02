@@ -1,5 +1,6 @@
 {
-  "name": "frontend",
+  "name": "stockflow-frontend",
+  "description": "Customer storefront and administration dashboard for retail order and inventory management.",
   "version": "0.1.0",
   "private": true,
   "dependencies": {

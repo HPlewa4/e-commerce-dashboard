@@ -7,7 +7,11 @@ import hashlib
 from db import get_db
 from models import *
 
-app = FastAPI()
+app = FastAPI(
+    title="Retail Order & Inventory Manager",
+    description="Retail order, product inventory, and customer management API.",
+    version="1.0.0",
+)
 
 app.add_middleware(
     CORSMiddleware,
